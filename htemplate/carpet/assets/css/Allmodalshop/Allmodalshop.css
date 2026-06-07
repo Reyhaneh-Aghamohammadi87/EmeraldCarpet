@@ -1,0 +1,69 @@
+ 
+  
+  .accordion-item + .accordion-item {
+    margin-top: 10px;
+  }
+  .accordion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    text-align: right;
+  }
+  .accordion-header .chev {
+    transition: transform 0.28s ease;
+    font-size: 18px;
+  }
+  .accordion-panel {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.32s cubic-bezier(0.2, 0.9, 0.2, 1);
+    border-top: 1px solid var(--border);
+    padding: 0 8px;
+    border-radius: 10px;
+    transition: all 0.5s;
+
+  }
+  .accordion-content-mobile  ,  .accordion-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .accordion-content a{
+    transition: all 0.5s;
+    padding-right: 13px;
+    border-radius: 13px;
+  }
+  .accordion-content-mobile a {
+    transition: all 0.5s;
+    padding-right: 13px;
+    background-color: var(--color-theme-nineth-primary);
+    color: white;
+    border-radius: 40px;
+  }
+   .accordion-content a:hover{
+    border-radius: 40px;
+    color: #fff;
+  }
+  .accordion-content a:hover{
+    background-color: var(--color-theme-primary);
+  }
+  .accordion-content-mobile , .accordion-content {
+    transition: all 0.5s;
+  }
+  .is-open .chev {
+    transform: rotate(-180deg);
+  }
+  
+  .option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+  }
+ 

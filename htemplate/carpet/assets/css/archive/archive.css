@@ -1,0 +1,6 @@
+.hover-bevel-archive:hover .bevel-archive {
+  @supports (corner-shape: squircle) {
+    border-radius: 10px;
+    corner-shape: bevel;
+  }
+}

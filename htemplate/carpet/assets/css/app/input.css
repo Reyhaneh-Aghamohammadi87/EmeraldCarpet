@@ -1,0 +1,84 @@
+@import url("../../component/Harmony-Menu/Harmony-menu.css");
+@import url("../../css/Allmodal/Allmodal.css");
+@import url("../../component/icon/brands.min.css");
+@import url("../../component/icon/fontawesome.css");
+@import url("../../component/icon/solid.min.css");
+@import "tailwindcss";
+@layer base {
+  .input {
+    font-size: 14px;
+    padding: 12px;
+    border-width: 2px;
+    border-left-color: var(--theme-fifth-primary);
+    border-top-color: var(--theme-fifth-primary);
+    border-right-color:var(--theme-primary);
+    border-bottom-color: var(--theme-primary);
+    border-radius: 30px;
+    width: 100%;
+  }
+  .input:focus {
+    outline-color: var(--theme-third-primary);
+  }
+}
+@theme {
+  --font-mypinar: "myPinar", sans-serif;
+  --color-theme-primary: var(--theme-primary);
+  --color-theme-second-primary: var(--theme-second-primary);
+  --color-theme-third-primary: var(--theme-third-primary);
+  --color-theme-forth-primary: var(--theme-forth-primary);
+  --color-theme-fifth-primary: var(--theme-fifth-primary);
+  --color-theme-sixth-primary: var(--theme-sixth-primary);
+  --color-theme-seventh-primary: var(--theme-seventh-primary);
+  --color-theme-eighth-primary:var(--theme-eighth-primary);
+  --color-theme-nineth-primary:var(--theme-nineth-primary);
+  --color-theme-tenth-primary:var(--theme-tenth-primary);
+  --color-theme-eleventh-primary:var(--theme-eleventh-primary);
+  --color-theme-twelvth-primary:var(--theme-twelvth-primary);
+  --color-theme-once-footer: var(--theme-once-footer);
+  --color-theme-secound-footer: var(--theme-secound-footer);
+  --color-theme-third-footer: var(--theme-third-footer);
+  --color-theme-contact: var(--theme-contact);
+  --color-theme-button: var(--theme-button);
+  --color-theme-Cream: var(--theme-Cream);
+  --color-theme-gary-750:var(--theme-gary-750);
+  --color-theme-menu:var(--theme-menu);
+  --color-theme-dark-primary:var(--theme-dark-primary);
+  --shadow-primary: 0 0 10px 3px rgb(225, 225, 225);
+  --shadow-about: 0 0 15px 2px #dbdbdb;
+  --text-so-small: 13px;
+  --text-12px: 12px;
+  --text-smaller: 17px;
+  --text-2xler: 28px;
+  --text-15px:15px;
+  --text-11px:11px;
+  --text-14px:14px;
+  --text-8px:8px;
+}
+:root {
+  --theme-primary: #24aca0;
+  --theme-second-primary: rgb(11, 11, 11);
+  --theme-third-primary: #178077;
+  --theme-forth-primary: #c2efea;
+  --theme-fifth-primary: #10554f;
+  --theme-sixth-primary: #156560;
+  --theme-seventh-primary: #91d7cf;
+  --theme-eighth-primary: #42d0c4;
+  --theme-nineth-primary: #12534e;
+  --theme-tenth-primary:#e4fcf9;
+  --theme-eleventh-primary:#1b9086;
+  --theme-twelvth-primary:#48e7d8;
+  --theme-gary-750:#333d4a ;
+  --theme-once-footer: #3fb8aa;
+  --theme-secound-footer: #64d0c4;
+  --theme-third-footer: #99f3e8;
+  --theme-dark-primary:#00a8a5;
+  --theme-contact: #e7ecf2;
+  --theme-menu:#e2e8f0;
+  --theme-Cream: #eae1ce;
+  --theme-button:#2abcb0;
+}
+
+@utility container {
+  padding-inline: 0.9rem;
+  margin-inline: auto;
+}

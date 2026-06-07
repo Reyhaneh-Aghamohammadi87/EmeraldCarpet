@@ -1,0 +1,145 @@
+.dropdown-btn::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 7px solid var(--color-theme-third-primary);
+  transition: transform 0.3s ease;
+}
+.dropdown.open .dropdown-btn::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+.line-footer::after {
+  content: "";
+  display: block;
+  width: 45%;
+  height: 5px;
+  background-color: var(--color-theme-third-primary);
+  position: absolute;
+  top: 95%;
+  right: 0;
+}
+.dialog{
+  opacity: 0;
+  transform: translateY(-200%);
+  transition: all 0.5s ease;
+}
+.dialog.show {
+  opacity: 1;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+.slider.owl-carousel .owl-nav button.owl-next,
+.slider.owl-carousel .owl-nav button.owl-prev {
+  background: var(--color-theme-primary);
+  color: #ffff;
+  width: 40px;
+  height: 40px;
+  font-size: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.owl-carousel .owl-stage-outer {
+  padding: 1rem 0;
+}
+
+.owl-theme .owl-dots .owl-dot span,
+.owl-theme .owl-dots .owl-dot.active span {
+  transition: width 0.5s;
+}
+.owl-theme .owl-dots .owl-dot.active span {
+  width: 1.75rem;
+}
+
+.slider.owl-carousel .owl-nav button.owl-next {
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.slider.owl-carousel .owl-nav button.owl-prev {
+  position: absolute;
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.slider.owl-carousel:hover .owl-nav button.owl-next {
+  left: -25px;
+  opacity: 1;
+}
+
+.slider.owl-carousel:hover .owl-nav button.owl-prev {
+  right: -25px;
+  opacity: 1;
+}
+.owl-theme .owl-dots .owl-dot span {
+  background-color: var(--color-theme-forth-primary);
+  transition: width 0.5s;
+}
+
+.owl-theme .owl-dots .owl-dot.active span {
+  background-color: var(--color-theme-third-primary);
+  width: 2rem;
+  transition: width 0.5s;
+}
+
+/*allmodaltab*/
+.tab-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  font-family: "mypinar" ,sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  color: #787878;
+  margin-left: 0.5rem;
+}
+.tab-btn.active { color: #24aca0; border-bottom-color: #24aca0; }
+
+.tab-panel { margin-top: 1rem; }
+
+.tab-content { display: none; opacity: 0; transition: opacity 0.3s ease; }
+.tab-content.active { display: block; opacity: 1; }
+
+/* جعبه متن (collapsed: 7rem) */
+.textBox {
+  max-height: 19.5rem;
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.85s ease;
+  background: #fff;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.textBox.expanded { /* class marker - بعد از expand ممکن max-height به none تبدیل شود */ }
+
+.controls { margin-top: 0.25rem; text-align: left; }
+.controls button {
+  border: none;
+  background: none;
+  color: #24aca0;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 0.4rem;
+}
+.hidden { display: none; }
+/*allmodaltab*/
+
+
+
+

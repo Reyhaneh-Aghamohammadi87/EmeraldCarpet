@@ -1,0 +1,10 @@
+.line-footer::after {
+    content: "";
+    display: block;
+    width: 45%;
+    height: 5px;
+    background-color: var(--color-theme-primary);
+    position: absolute;
+    top: 95%;
+    right: 0;
+  }

@@ -1,0 +1,164 @@
+/* .tab-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  font-family: "mypinar" ,sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  color: #787878;
+  margin-left: 0.5rem;
+}
+.tab-btn.active { color: #24aca0; border-bottom-color: #24aca0; }
+
+.tab-panel { margin-top: 1rem; }
+
+.tab-content { display: none; opacity: 0; transition: opacity 0.3s ease; }
+.tab-content.active { display: block; opacity: 1; }
+
+.textBox {
+  max-height: 19.5rem;
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.85s ease;
+  background: #fff;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.textBox.expanded {  }
+
+.controls { margin-top: 0.25rem; text-align: left; }
+.controls button {
+  border: none;
+  background: none;
+  color: #24aca0;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 0.4rem;
+}
+.hidden { display: none; } */
+body{
+  background-color: #ffffff;
+  
+}
+.group-product li.group-product_after::after {
+  content: "_";
+  display: inline-block;
+  margin: 0 5px;
+  vertical-align: middle;
+}
+
+.group-product li:last-child.group-product_after::after {
+  display: none;
+}
+
+.tab-content__pane {
+  display: none;
+}
+.tab-content__pane.show {
+  display: block;
+}
+
+.add-class-introduction {
+  height: auto !important;
+}
+.add-class-introduction-span { display:none; }
+.add-class-view-less { display:block !important; }
+.view-less { display:none; }
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn-group label{
+    padding:.25rem .5rem;
+    background: #f9f9f9;
+    border-radius: .25rem;
+    color: #686868;
+    transition: all .15s ease;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    cursor: pointer;
+    border: 1px solid #d3d3d3;
+}
+
+.btn-group input{
+    display: none;
+}
+
+.btn-group label:has(*:checked) {
+    background-color: var(--Primary);
+    transform: scale(1.1,1.1);
+    color: #121212;
+     border: 1px solid #121212;
+}
+
+/*prosessBar*/
+.progress {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    height: 14px;
+    overflow: hidden;
+    font-size: 0;
+    border-radius: 10px;
+    background-color: #cfcfca;
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    margin: 0 15px;
+}
+
+.progress-bar {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    color: #fff;
+    background-color: #121212;
+}
+
+/*prosessBar*/
+
+/* rating */
+.stars .harmony-icon-star i{
+    color: #121212;
+    
+}
+
+.stars .harmony-icon-star:hover~.harmony-icon-star i {
+    color: #121212;
+    
+}
+
+.stars:hover .harmony-icon-star i {
+    color: var(--theme-star);
+    
+    
+}
+
+.stars.selected .harmony-icon-star.active~.harmony-icon-star i {
+    color: var(--theme-star);
+    
+}
+
+.stars.selected .harmony-icon-star:not(.active) i {
+    color: var(--theme-star);
+
+}
+
+.stars.selected .harmony-icon-star.active i {
+    color: #bf3617;
+    
+}
+
+/* rating */
